@@ -1,5 +1,5 @@
 # <p align="left">
-# <a target="blank"><img align="center" src="https://github.com/Nico25Mac/imagenes/assets/112595518/0b08501e-8426-419f-ab1e-37593c499dda" alt="Nico25mac#2580" height="146" width="500" /></a></p>
+# <a target="blank"><img align="center" src="https://github.com/Nico25Mac/imagenes/assets/112595518/0b08501e-8426-419f-ab1e-37593c499dda" height="146" width="500" /></a></p>
 
 ### ¡Hola y bienvenido a la Wiki de  _**POWER BITS**_ 😄🖐! Nos complace que estés aquí para explorar la documentación detallada de nuestros proyectos y metodologías de trabajo.
 
