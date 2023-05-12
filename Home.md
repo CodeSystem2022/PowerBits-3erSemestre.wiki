@@ -1,5 +1,5 @@
 # <p align="left">
-# <a target="blank"><img align="center" src="https://raw.githubusercontent.com/PowerBits-UTN/pruebo_proyecto/main/PowerWikipedia.png?token=GHSAT0AAAAAACBLZWC5SG2PDYFPHZDACD6OZC5VUIQ" height="146" width="500" /></a></p>
+# <a target="blank"><img align="center" src="https://github.com/PowerBits-UTN/pruebo_proyecto/blob/main/PowerWikipedia.png" height="146" width="500" /></a></p>
 
 
 ## ▫ Presentación
