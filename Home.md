@@ -1,7 +1,7 @@
 # <p align="left">
 # <a target="blank"><img align="center" src="https://raw.githubusercontent.com/PowerBits-UTN/pruebo_proyecto/main/PowerWikipedia.png?token=GHSAT0AAAAAACBLZWC5SG2PDYFPHZDACD6OZC5VUIQ" height="146" width="500" /></a></p>
 
-### Presentación
+## Presentación
 ¡Hola y bienvenido a la Wiki de  _**POWER BITS**_ 😄🖐! Nos complace que estés aquí para explorar la documentación detallada de nuestros proyectos y metodologías de trabajo.
 
 Aquí encontraras detalles sobre la metodología de trabajo que seguimos en Power Bits. Esto incluye información sobre nuestro procedimiento en la gestión de proyectos, así también cómo organizamos nuestro flujo de trabajo, y cómo mantenemos la comunicación y la colaboración en el equipo.
