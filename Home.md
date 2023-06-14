@@ -18,7 +18,7 @@ Aquí encontraras detalles sobre la metodología de trabajo que seguimos en Powe
 
 [**Semana - 2**](https://github.com/CodeSystem2022/PowerBits-3erSemestre/releases/tag/Semana-2)
 
-[**Semana - 3**]()
+[**Semana - 3**](https://github.com/CodeSystem2022/PowerBits-3erSemestre/releases/tag/Semana-3)
 
 [**Semana - 4**]()
 
@@ -28,9 +28,11 @@ Aquí encontraras detalles sobre la metodología de trabajo que seguimos en Powe
 
 [**Semana - 7**](https://github.com/CodeSystem2022/PowerBits-3erSemestre/releases/tag/Semana-7)
 
-[**Semana - 8**]()
+[**Semana - 8**](https://github.com/CodeSystem2022/PowerBits-3erSemestre/releases/tag/Semana_8)
 
 [**Semana - 9**](https://github.com/CodeSystem2022/PowerBits-3erSemestre/releases/tag/Semana-9)
+
+[**Semana - 10**]()
 
 ## ▫ Metodología de Trabajo
 
