@@ -34,6 +34,12 @@ Aquí encontraras detalles sobre la metodología de trabajo que seguimos en Powe
 
 [**Semana - 10**](https://github.com/CodeSystem2022/PowerBits-3erSemestre/releases/tag/Semana-10)
 
+[**Semana - 11**](https://github.com/CodeSystem2022/PowerBits-3erSemestre/releases/tag/Semana-11)
+
+[**Semana - 12**](https://github.com/CodeSystem2022/PowerBits-3erSemestre/releases/tag/Semana-12)
+
+[**Semana - 13**]()
+
 ## ▫ Metodología de Trabajo
 
 GitHub proporciona herramientas tanto como para la integración continua y la entrega continua, que pueden ayudar a los equipos a automatizar los procesos de compilación, prueba y entrega de su software. 
